@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Varshar721/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Varshar721/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0087-scramble-string](https://github.com/Varshar721/LeetCode/tree/master/0087-scramble-string) |
 | [0242-valid-anagram](https://github.com/Varshar721/LeetCode/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Varshar721/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0087-scramble-string](https://github.com/Varshar721/LeetCode/tree/master/0087-scramble-string) |
 ## Manacher
 |  |
 | ------- |
