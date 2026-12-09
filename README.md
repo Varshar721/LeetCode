@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/Varshar721/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Varshar721/LeetCode/tree/master/0220-contains-duplicate-iii) |
+| [0221-maximal-square](https://github.com/Varshar721/LeetCode/tree/master/0221-maximal-square) |
 ## Hash Table
 |  |
 | ------- |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/Varshar721/LeetCode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/Varshar721/LeetCode/tree/master/0091-decode-ways) |
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
+| [0221-maximal-square](https://github.com/Varshar721/LeetCode/tree/master/0221-maximal-square) |
 ## Manacher
 |  |
 | ------- |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Varshar721/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Varshar721/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Varshar721/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0221-maximal-square](https://github.com/Varshar721/LeetCode/tree/master/0221-maximal-square) |
 ## Simulation
 |  |
 | ------- |
