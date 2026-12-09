@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Varshar721/LeetCode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Varshar721/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Varshar721/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Varshar721/LeetCode/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/Varshar721/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Varshar721/LeetCode/tree/master/0090-subsets-ii) |
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Varshar721/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Varshar721/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Varshar721/LeetCode/tree/master/0055-jump-game) |
 | [0087-scramble-string](https://github.com/Varshar721/LeetCode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/Varshar721/LeetCode/tree/master/0091-decode-ways) |
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
@@ -161,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/Varshar721/LeetCode/tree/master/0052-n-queens-ii) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/Varshar721/LeetCode/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
