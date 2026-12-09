@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Varshar721/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Varshar721/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Varshar721/LeetCode/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/Varshar721/LeetCode/tree/master/0068-text-justification) |
 | [0088-merge-sorted-array](https://github.com/Varshar721/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Varshar721/LeetCode/tree/master/0090-subsets-ii) |
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Varshar721/LeetCode/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/Varshar721/LeetCode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/Varshar721/LeetCode/tree/master/0068-text-justification) |
 | [0087-scramble-string](https://github.com/Varshar721/LeetCode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/Varshar721/LeetCode/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/Varshar721/LeetCode/tree/master/0093-restore-ip-addresses) |
@@ -201,4 +203,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Varshar721/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/Varshar721/LeetCode/tree/master/0068-text-justification) |
 <!---LeetCode Topics End-->
