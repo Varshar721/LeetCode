@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Varshar721/LeetCode/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/Varshar721/LeetCode/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0148-sort-list) |
 ## Math
 |  |
 | ------- |
@@ -59,12 +60,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Varshar721/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0148-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0148-sort-list) |
 ## Two Pointers
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Varshar721/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0088-merge-sorted-array](https://github.com/Varshar721/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0143-reorder-list](https://github.com/Varshar721/LeetCode/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0148-sort-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -81,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Varshar721/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/Varshar721/LeetCode/tree/master/0242-valid-anagram) |
 ## Backtracking
 |  |
@@ -127,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Varshar721/LeetCode/tree/master/0146-lru-cache) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
