@@ -59,12 +59,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/Varshar721/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Varshar721/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0223-rectangle-area](https://github.com/Varshar721/LeetCode/tree/master/0223-rectangle-area) |
+| [0224-basic-calculator](https://github.com/Varshar721/LeetCode/tree/master/0224-basic-calculator) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Varshar721/LeetCode/tree/master/0002-add-two-numbers) |
 | [0060-permutation-sequence](https://github.com/Varshar721/LeetCode/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/Varshar721/LeetCode/tree/master/0143-reorder-list) |
+| [0224-basic-calculator](https://github.com/Varshar721/LeetCode/tree/master/0224-basic-calculator) |
 ## String
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Varshar721/LeetCode/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/Varshar721/LeetCode/tree/master/0093-restore-ip-addresses) |
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
+| [0224-basic-calculator](https://github.com/Varshar721/LeetCode/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Varshar721/LeetCode/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
@@ -154,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Varshar721/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Varshar721/LeetCode/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Varshar721/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/Varshar721/LeetCode/tree/master/0224-basic-calculator) |
 ## Tree
 |  |
 | ------- |
