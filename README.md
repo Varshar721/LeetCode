@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Varshar721/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/Varshar721/LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/Varshar721/LeetCode/tree/master/0220-contains-duplicate-iii) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Varshar721/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/Varshar721/LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/Varshar721/LeetCode/tree/master/0220-contains-duplicate-iii) |
 ## Binary Search
 |  |
 | ------- |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0148-sort-list) |
 | [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/Varshar721/LeetCode/tree/master/0220-contains-duplicate-iii) |
 | [0242-valid-anagram](https://github.com/Varshar721/LeetCode/tree/master/0242-valid-anagram) |
 ## Backtracking
 |  |
@@ -239,4 +242,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/Varshar721/LeetCode/tree/master/0220-contains-duplicate-iii) |
+## Bucket Sort
+|  |
+| ------- |
+| [0220-contains-duplicate-iii](https://github.com/Varshar721/LeetCode/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
