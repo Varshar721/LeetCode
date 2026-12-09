@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Varshar721/LeetCode/tree/master/0002-add-two-numbers) |
+| [0060-permutation-sequence](https://github.com/Varshar721/LeetCode/tree/master/0060-permutation-sequence) |
 | [0089-gray-code](https://github.com/Varshar721/LeetCode/tree/master/0089-gray-code) |
 | [0149-max-points-on-a-line](https://github.com/Varshar721/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Varshar721/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Varshar721/LeetCode/tree/master/0002-add-two-numbers) |
+| [0060-permutation-sequence](https://github.com/Varshar721/LeetCode/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/Varshar721/LeetCode/tree/master/0143-reorder-list) |
 ## String
 |  |
