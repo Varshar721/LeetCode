@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0052-n-queens-ii](https://github.com/Varshar721/LeetCode/tree/master/0052-n-queens-ii) |
 | [0089-gray-code](https://github.com/Varshar721/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Varshar721/LeetCode/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/Varshar721/LeetCode/tree/master/0093-restore-ip-addresses) |
@@ -153,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Varshar721/LeetCode/tree/master/0149-max-points-on-a-line) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Varshar721/LeetCode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
