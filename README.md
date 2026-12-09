@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Varshar721/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Varshar721/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
 ## Hash Table
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Varshar721/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Varshar721/LeetCode/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0148-sort-list) |
+| [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
 ## Two Pointers
 |  |
 | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Varshar721/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0148-sort-list) |
+| [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
 | [0242-valid-anagram](https://github.com/Varshar721/LeetCode/tree/master/0242-valid-anagram) |
 ## Backtracking
 |  |
@@ -213,4 +216,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Varshar721/LeetCode/tree/master/0069-sqrtx) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
+## Segment Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
+## Sweep Line
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
+## Ordered Set
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/Varshar721/LeetCode/tree/master/0218-the-skyline-problem) |
 <!---LeetCode Topics End-->
