@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Varshar721/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0087-scramble-string](https://github.com/Varshar721/LeetCode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/Varshar721/LeetCode/tree/master/0091-decode-ways) |
+| [0093-restore-ip-addresses](https://github.com/Varshar721/LeetCode/tree/master/0093-restore-ip-addresses) |
 | [0242-valid-anagram](https://github.com/Varshar721/LeetCode/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0089-gray-code](https://github.com/Varshar721/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Varshar721/LeetCode/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/Varshar721/LeetCode/tree/master/0093-restore-ip-addresses) |
 ## Bit Manipulation
 |  |
 | ------- |
