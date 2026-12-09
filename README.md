@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/Varshar721/LeetCode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/Varshar721/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/Varshar721/LeetCode/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/Varshar721/LeetCode/tree/master/0089-gray-code) |
 | [0149-max-points-on-a-line](https://github.com/Varshar721/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Varshar721/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Varshar721/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0069-sqrtx](https://github.com/Varshar721/LeetCode/tree/master/0069-sqrtx) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -204,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Varshar721/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Varshar721/LeetCode/tree/master/0068-text-justification) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Varshar721/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
