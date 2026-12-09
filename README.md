@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Varshar721/LeetCode/tree/master/0002-add-two-numbers) |
+| [0089-gray-code](https://github.com/Varshar721/LeetCode/tree/master/0089-gray-code) |
 ## Recursion
 |  |
 | ------- |
@@ -65,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Varshar721/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Varshar721/LeetCode/tree/master/0242-valid-anagram) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/Varshar721/LeetCode/tree/master/0089-gray-code) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/Varshar721/LeetCode/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
