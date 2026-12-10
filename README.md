@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Varshar721/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Varshar721/LeetCode/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/Varshar721/LeetCode/tree/master/0221-maximal-square) |
+| [2295-replace-elements-in-an-array](https://github.com/Varshar721/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/Varshar721/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0219-contains-duplicate-ii](https://github.com/Varshar721/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Varshar721/LeetCode/tree/master/0242-valid-anagram) |
+| [2295-replace-elements-in-an-array](https://github.com/Varshar721/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Varshar721/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Varshar721/LeetCode/tree/master/0068-text-justification) |
+| [2295-replace-elements-in-an-array](https://github.com/Varshar721/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Newton's Method
 |  |
 | ------- |
