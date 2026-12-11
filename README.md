@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Varshar721/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Varshar721/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0174-dungeon-game](https://github.com/Varshar721/LeetCode/tree/master/0174-dungeon-game) |
 | [0212-word-search-ii](https://github.com/Varshar721/LeetCode/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/Varshar721/LeetCode/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Varshar721/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Varshar721/LeetCode/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Varshar721/LeetCode/tree/master/0097-interleaving-string) |
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
+| [0174-dungeon-game](https://github.com/Varshar721/LeetCode/tree/master/0174-dungeon-game) |
 | [0213-house-robber-ii](https://github.com/Varshar721/LeetCode/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/Varshar721/LeetCode/tree/master/0221-maximal-square) |
 ## Manacher
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Varshar721/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Varshar721/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Varshar721/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0174-dungeon-game](https://github.com/Varshar721/LeetCode/tree/master/0174-dungeon-game) |
 | [0212-word-search-ii](https://github.com/Varshar721/LeetCode/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/Varshar721/LeetCode/tree/master/0221-maximal-square) |
 ## Simulation
