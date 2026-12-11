@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Varshar721/LeetCode/tree/master/0002-add-two-numbers) |
+| [0043-multiply-strings](https://github.com/Varshar721/LeetCode/tree/master/0043-multiply-strings) |
 | [0060-permutation-sequence](https://github.com/Varshar721/LeetCode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/Varshar721/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Varshar721/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/Varshar721/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Varshar721/LeetCode/tree/master/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/Varshar721/LeetCode/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Varshar721/LeetCode/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/Varshar721/LeetCode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Varshar721/LeetCode/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/Varshar721/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Varshar721/LeetCode/tree/master/0068-text-justification) |
