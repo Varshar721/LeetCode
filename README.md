@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Varshar721/LeetCode/tree/master/0002-add-two-numbers) |
+| [0044-wildcard-matching](https://github.com/Varshar721/LeetCode/tree/master/0044-wildcard-matching) |
 | [0060-permutation-sequence](https://github.com/Varshar721/LeetCode/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/Varshar721/LeetCode/tree/master/0143-reorder-list) |
 | [0224-basic-calculator](https://github.com/Varshar721/LeetCode/tree/master/0224-basic-calculator) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Varshar721/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Varshar721/LeetCode/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/Varshar721/LeetCode/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/Varshar721/LeetCode/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/Varshar721/LeetCode/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/Varshar721/LeetCode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Varshar721/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/Varshar721/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Varshar721/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/Varshar721/LeetCode/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/Varshar721/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Varshar721/LeetCode/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Varshar721/LeetCode/tree/master/0063-unique-paths-ii) |
@@ -297,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Varshar721/LeetCode/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/Varshar721/LeetCode/tree/master/0055-jump-game) |
 ## Quicksort
 |  |
