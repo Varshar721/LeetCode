@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Varshar721/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Varshar721/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Varshar721/LeetCode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Varshar721/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Varshar721/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Varshar721/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Varshar721/LeetCode/tree/master/0056-merge-intervals) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Varshar721/LeetCode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Varshar721/LeetCode/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Varshar721/LeetCode/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/Varshar721/LeetCode/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Varshar721/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0140-word-break-ii](https://github.com/Varshar721/LeetCode/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/Varshar721/LeetCode/tree/master/0146-lru-cache) |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/Varshar721/LeetCode/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/Varshar721/LeetCode/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/Varshar721/LeetCode/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/Varshar721/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Varshar721/LeetCode/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/Varshar721/LeetCode/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Varshar721/LeetCode/tree/master/0067-add-binary) |
@@ -184,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/Varshar721/LeetCode/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/Varshar721/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Varshar721/LeetCode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Varshar721/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Varshar721/LeetCode/tree/master/0147-insertion-sort-list) |
